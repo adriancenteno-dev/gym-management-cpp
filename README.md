@@ -1,6 +1,6 @@
 # Gym Management in C++
 
-Intermediate assignment for the **Programming I (PRO1)** course at UPC, completed in the Q2 term of the 2024-25 academic year.
+Intermediate pair assignment for the **Programming I (PRO1)** course at UPC, completed in the Q2 term of the 2024-25 academic year.
 
 A console program that manages a gym: it registers members and classes, handles class bookings and cancellations, and lists members and classes in different ways. It is built around three classes (`Membre`, `Classe` and `Gimnas`) with `Pre`/`Post` specifications for every method.
 
@@ -80,4 +80,4 @@ Program messages are in Catalan.
 
 ## Author
 
-Adrián Centeno Castro
+Adrián Centeno Castro (developed in pairs)
